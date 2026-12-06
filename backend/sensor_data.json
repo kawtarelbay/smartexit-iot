@@ -1,0 +1,10 @@
+{
+  "timestamp": "2030-06-01T18:00:00+00:00",
+  "zones": [
+    {"zone_id": "A", "count": 12000, "pmr_count": 100, "entries": 40, "exits": 15},
+    {"zone_id": "B", "count": 11000, "pmr_count": 120, "entries": 35, "exits": 10},
+    {"zone_id": "C", "count": 13000, "pmr_count": 90,  "entries": 50, "exits": 20},
+    {"zone_id": "D", "count": 10000, "pmr_count": 110, "entries": 30, "exits": 12}
+  ],
+  "exits_status": {"S1": "available", "S2": "congested", "S3": "available"}
+}
