@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "source": "Fiche technique SmartExit, section 4 (hypotheses de simulation, pas des mesures du stade)",
+  "noeuds": ["A", "B", "C", "D", "S1", "S2", "S3"],
+  "couloirs": [
+    {"de": "A", "vers": "S1", "distance": 80,  "largeur": 3.0, "escaliers": false, "accessible_pmr": true},
+    {"de": "A", "vers": "S2", "distance": 120, "largeur": 2.5, "escaliers": false, "accessible_pmr": true},
+    {"de": "B", "vers": "S2", "distance": 70,  "largeur": 3.0, "escaliers": false, "accessible_pmr": true},
+    {"de": "B", "vers": "S3", "distance": 110, "largeur": 2.0, "escaliers": true,  "accessible_pmr": false},
+    {"de": "C", "vers": "S1", "distance": 130, "largeur": 2.5, "escaliers": true,  "accessible_pmr": false},
+    {"de": "C", "vers": "S3", "distance": 90,  "largeur": 3.0, "escaliers": false, "accessible_pmr": true},
+    {"de": "D", "vers": "S2", "distance": 100, "largeur": 3.0, "escaliers": false, "accessible_pmr": true},
+    {"de": "D", "vers": "S3", "distance": 75,  "largeur": 2.0, "escaliers": true,  "accessible_pmr": false}
+  ]
+}

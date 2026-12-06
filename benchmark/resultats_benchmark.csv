@@ -1,0 +1,9 @@
+scenario,nom,strategie,temps_total_s,temps_pmr_s,occupation_max_zone_pct,file_max_sortie,redirigees,nb_alertes,non_evacues,pmr_via_escaliers
+1,Foule normale,smartexit,935,205,81.4,17400,9890,1,0,0
+1,Foule normale,classique,1025,80,81.4,18810,0,0,0,110
+2,Zone C saturee,smartexit,935,205,90.8,17400,9890,2,0,0
+2,Zone C saturee,classique,1090,80,90.8,19930,0,0,0,110
+3,Sortie S3 bloquee,smartexit,1110,,81.4,20000,22800,2,90,0
+3,Sortie S3 bloquee,classique,1115,575,81.4,20090,23000,0,0,90
+4,"S1 et S2 encombrees, pression sur S3",smartexit,1810,210,81.4,19200,9890,1,0,0
+4,"S1 et S2 encombrees, pression sur S3",classique,1070,80,81.4,18810,0,0,0,110
