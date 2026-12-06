@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "source": "Fiche technique SmartExit - Stade Prince Moulay Abdellah, Rabat (v1.0, 5 dec. 2026)",
+  "population_max_simulee": 63900,
+  "seuils": {"orange": 60, "rouge": 85},
+  "vitesses_m_s": {"standard": 1.2, "pmr": 0.5},
+  "largeur_min_m": {"standard": 1.0, "pmr": 1.5},
+  "frequence_maj_s": 5,
+  "places_adaptees": {"fauteuils_roulants": 329, "easy_access": 247, "total": 576},
+  "zones": {
+    "A": {"nom": "Tribune Nord",  "type": "tribune", "capacite": 15975, "places_pmr": 144},
+    "B": {"nom": "Tribune Sud",   "type": "tribune", "capacite": 15975, "places_pmr": 144},
+    "C": {"nom": "Tribune Est",   "type": "tribune", "capacite": 15975, "places_pmr": 144},
+    "D": {"nom": "Tribune Ouest", "type": "tribune", "capacite": 15975, "places_pmr": 144}
+  },
+  "sorties": {
+    "S1": {"nom": "Sortie Nord", "accessible_pmr": true,  "capacite": 21300, "reserve_pmr": 0},
+    "S2": {"nom": "Sortie Sud",  "accessible_pmr": false, "capacite": 21300, "reserve_pmr": 0},
+    "S3": {"nom": "Sortie Est",  "accessible_pmr": true,  "capacite": 21300, "reserve_pmr": 576}
+  },
+  "_hypotheses_a_valider": [
+    "capacite des sorties : 63 900 / 3 = 21 300 (repartition uniforme, absente de la fiche)",
+    "reserve_pmr sur S3 : 576 = total des places adaptees (valeur a fixer avec le Membre 2)"
+  ]
+}
