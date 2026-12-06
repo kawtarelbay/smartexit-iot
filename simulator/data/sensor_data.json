@@ -1,0 +1,38 @@
+{
+    "timestamp": "2026-12-06T11:29:42.824633+00:00",
+    "zones": [
+        {
+            "zone_id": "A",
+            "count": 15974,
+            "pmr_count": 144,
+            "entries": 0,
+            "exits": 1
+        },
+        {
+            "zone_id": "B",
+            "count": 6517,
+            "pmr_count": 143,
+            "entries": 10,
+            "exits": 3
+        },
+        {
+            "zone_id": "C",
+            "count": 8195,
+            "pmr_count": 143,
+            "entries": 13,
+            "exits": 10
+        },
+        {
+            "zone_id": "D",
+            "count": 8615,
+            "pmr_count": 142,
+            "entries": 0,
+            "exits": 6
+        }
+    ],
+    "exits_status": {
+        "S1": "available",
+        "S2": "available",
+        "S3": "available"
+    }
+}
